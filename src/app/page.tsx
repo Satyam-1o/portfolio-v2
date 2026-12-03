@@ -1,14 +1,9 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import { PageShell } from "@/components/page-shell";
 import { Bio } from "@/components/bio";
 import { Activity } from "@/components/activity";
 import { SocialLinks } from "@/components/socials";
 import { site } from "@/content/site";
-
-export const metadata: Metadata = {
-  title: "about",
-};
 
 const linkClass =
   "text-fg underline-offset-4 transition-colors hover:text-accent hover:underline hover:decoration-accent/40";
