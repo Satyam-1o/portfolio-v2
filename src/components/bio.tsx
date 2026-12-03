@@ -29,8 +29,8 @@ export function Bio() {
 
         <p>
           i spend most of my time on{" "}
-          <strong className="font-semibold text-fg">side projects</strong>,
-          applied ai, and devops. the internet knows me as{" "}
+          <strong className="font-semibold text-fg">side projects</strong>, aiml,
+          and devops. the internet knows me as{" "}
           <a
             href="https://x.com/satyam_o_"
             target="_blank"
@@ -44,6 +44,14 @@ export function Bio() {
             email
           </a>
           .
+        </p>
+
+        <p>
+          right now i&apos;m building{" "}
+          <strong className="font-semibold text-fg">boombox</strong>, a private
+          listening room for friends, and tinkering with small tools. i care
+          about the details that make software feel calm and fast. outside of
+          code, i&apos;m usually watching movies, reading, or down a rabbit hole.
         </p>
       </div>
     </section>

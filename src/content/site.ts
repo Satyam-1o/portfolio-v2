@@ -207,7 +207,7 @@ export const education: EducationEntry[] = [
     location: "ghaziabad, india",
     cgpa: "8.5",
     description:
-      "currently pursuing my bachelor's in computer science, with a focus on software engineering, systems, and applied ai.",
+      "currently pursuing my bachelor's in computer science, with a focus on software engineering, systems, and aiml.",
     coursework: [
       "data structures",
       "operating systems",

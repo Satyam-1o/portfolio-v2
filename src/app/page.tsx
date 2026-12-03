@@ -51,7 +51,7 @@ export default function AboutPage() {
                   <strong className="font-semibold text-fg">b.tech cse</strong>{" "}
                   at KIET · CGPA{" "}
                   <strong className="font-semibold text-fg">8.5</strong> · into{" "}
-                  <strong className="font-semibold text-fg">applied ai</strong>{" "}
+                  <strong className="font-semibold text-fg">aiml</strong>{" "}
                   &amp;{" "}
                   <strong className="font-semibold text-fg">devops</strong>.
                 </p>
@@ -76,7 +76,7 @@ export default function AboutPage() {
             </ul>
           </section>
 
-          <div className="relative mt-8 aspect-[2.2/1] overflow-hidden rounded-[6px] border border-line bg-[#04121c]">
+          <div className="relative mt-8 aspect-[2.2/1] overflow-hidden rounded-[6px] border border-line bg-[#04121c] [@media(max-height:860px)]:aspect-[3/1]">
             <Image
               src="/images/knight-at-the-crossroads.jpg"
               alt="A knight resting by the water — Knight at the Crossroads by Viktor Vasnetsov"
