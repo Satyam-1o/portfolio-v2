@@ -219,9 +219,12 @@ export const education: EducationEntry[] = [
 ];
 
 export const techStack = [
-  { label: "languages", items: ["python", "typescript", "java", "c"] },
+  {
+    label: "languages",
+    items: ["python", "typescript", "javascript", "go", "c++"],
+  },
   { label: "frontend", items: ["react", "next.js", "tailwind css"] },
-  { label: "backend", items: ["node.js", "express", "postgresql"] },
+  { label: "backend", items: ["node.js", "express", "postgresql", "redis"] },
   { label: "ai/ml", items: ["pytorch", "scikit-learn"] },
   { label: "cloud & devops", items: ["aws", "docker", "git", "linux"] },
 ];
