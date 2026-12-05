@@ -41,7 +41,7 @@ export type LogoName =
   | "haikei"
   | "eduquest"
   | "pomodoro"
-  | "panepdf"
+  | "pdflab"
   | "focus"
   | "tempad"
   | "astraa"
@@ -117,24 +117,23 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "eduquest",
-    logo: "eduquest",
+    name: "pdflab",
+    logo: "pdflab",
     status: "live",
     statusTone: "active",
-    tagline:
-      "gamify your environmental learning journey with interactive lessons, projects, and a vibrant community.",
-    tech: ["javascript", "react"],
-    image: "/images/projects/eduquest.jpg",
-    imageAlt: "EduQuest pixel-art landing page",
+    tagline: "pdf work, no upload — a private pdf workbench in your browser.",
+    tech: ["typescript", "react", "pdf.js"],
+    image: "/images/projects/pdflab.jpg",
+    imageAlt: "PDFLab landing page — pdf work, no upload",
     links: [
       {
         label: "visit",
-        href: "https://edu-quest-iota.vercel.app",
+        href: "https://pdflab-two.vercel.app",
         icon: "external",
       },
       {
         label: "github",
-        href: "https://github.com/Satyam-1o/EduQuest",
+        href: "https://github.com/Satyam-1o/pdflab",
         icon: "github",
       },
     ],
@@ -178,14 +177,6 @@ export const otherProjects: OtherProject[] = [
     description:
       "a minimal tokyo-night themed cli pomodoro timer built with node.js.",
     github: "https://github.com/Satyam-1o/pomodoro-cli",
-  },
-  {
-    name: "pane & pdf",
-    logo: "panepdf",
-    description:
-      "work on your pdfs without sending them anywhere — merge, split, annotate, and compress in the browser.",
-    href: "https://pane-and-pdf.vercel.app",
-    github: "https://github.com/Satyam-1o/Pane-and-pdf",
   },
 ];
 

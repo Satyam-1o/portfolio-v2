@@ -18,7 +18,7 @@ const otherTiles: Record<
   haikei: { char: "h", bg: "bg-[#0c0f11]", fg: "text-[#ff3b30]" },
   eduquest: { char: "e", bg: "bg-[#f7e9a0]", fg: "text-[#111111]" },
   pomodoro: { char: "p", bg: "bg-[#1a1b26]", fg: "text-[#f7768e]" },
-  panepdf: { char: "p", bg: "bg-[#0c1016]", fg: "text-[#5eead4]" },
+  pdflab: { char: "p", bg: "bg-[#080808]", fg: "text-[#c6f432]" },
   clawdium: { char: "c", bg: "bg-[#f0e6d2]", fg: "text-[#4a3320]" },
   lineagegate: { char: "l", bg: "bg-[#151515]", fg: "text-white" },
   mednotes: { char: "m", bg: "bg-[#1f76d2]", fg: "text-white" },
