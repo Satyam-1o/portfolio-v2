@@ -73,10 +73,28 @@ export default function AboutPage() {
                   </a>
                 </p>
               </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-dim" aria-hidden="true">
+                  •
+                </span>
+                <p>
+                  building{" "}
+                  <strong className="font-semibold text-fg">blur</strong> — name
+                  the film through the blur —{" "}
+                  <a
+                    href="https://blur.satyyam.me"
+                    target="_blank"
+                    rel="noreferrer"
+                    className={linkClass}
+                  >
+                    blur.satyyam.me ↗
+                  </a>
+                </p>
+              </li>
             </ul>
           </section>
 
-          <div className="relative mt-8 aspect-[2.2/1] overflow-hidden rounded-[6px] border border-line bg-[#04121c] [@media(max-height:860px)]:aspect-[3/1]">
+          <div className="relative mt-5 aspect-[2.2/1] overflow-hidden rounded-[6px] border border-line bg-[#04121c] [@media(max-height:860px)]:aspect-[3/1]">
             <Image
               src="/images/knight-at-the-crossroads.jpg"
               alt="A knight resting by the water — Knight at the Crossroads by Viktor Vasnetsov"
