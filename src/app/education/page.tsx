@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function EducationPage() {
   return (
-    <PageShell title="education" subtitle="where i've learned">
+    <PageShell title="education" subtitle="what i've learned">
       <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-14">
         <section className="min-w-0 lg:max-w-[720px]">
           <SectionLabel className="mb-9">education</SectionLabel>
