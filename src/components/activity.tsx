@@ -1,8 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import Link from "next/link";
 import { RefreshCw } from "lucide-react";
 import { site } from "@/content/site";
+import { formatPostDate, posts } from "@/content/posts";
 import { cn } from "@/lib/cn";
 
 const levelClasses = [
@@ -237,17 +239,25 @@ export function Activity() {
       <h2 className="text-[10.5px] uppercase tracking-[0.16em] text-muted">
         writing
       </h2>
-      <p className="mt-4 text-[13px] leading-relaxed text-fg/75">
-        coming soon.
-      </p>
-      <a
-        href={site.github.url}
-        target="_blank"
-        rel="noreferrer"
+      {posts[0] ? (
+        <Link
+          href={`/writings/${posts[0].slug}`}
+          className="group mt-4 block"
+        >
+          <p className="text-[13px] font-medium leading-relaxed text-fg/85 transition-colors group-hover:text-accent">
+            {posts[0].title}
+          </p>
+          <p className="mt-1.5 text-[10.5px] uppercase tracking-[0.12em] text-dim">
+            {formatPostDate(posts[0].date)} · {posts[0].readingTime}
+          </p>
+        </Link>
+      ) : null}
+      <Link
+        href="/writings"
         className="mt-2 inline-flex items-center gap-1 text-[11px] font-semibold text-fg transition-colors hover:text-accent"
       >
-        follow on github ↗
-      </a>
+        all writing ↗
+      </Link>
     </div>
   );
 }

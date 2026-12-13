@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { PageShell } from "@/components/page-shell";
 import { Bio } from "@/components/bio";
 import { Activity } from "@/components/activity";
@@ -91,10 +92,28 @@ export default function AboutPage() {
                   </a>
                 </p>
               </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-dim" aria-hidden="true">
+                  •
+                </span>
+                <p>
+                  wrote{" "}
+                  <strong className="font-semibold text-fg">
+                    two pairs of headphones, one movie
+                  </strong>{" "}
+                  —{" "}
+                  <Link
+                    href="/writings/share-audio-two-bluetooth-headphones-pipewire"
+                    className={linkClass}
+                  >
+                    read it ↗
+                  </Link>
+                </p>
+              </li>
             </ul>
           </section>
 
-          <div className="relative mt-5 aspect-[2.2/1] overflow-hidden rounded-[6px] border border-line bg-[#04121c] [@media(max-height:860px)]:aspect-[3/1]">
+          <div className="relative mt-5 aspect-[2.2/1] overflow-hidden rounded-[6px] border border-line bg-[#04121c] lg:aspect-[2.45/1] [@media(max-height:860px)]:aspect-[3/1]">
             <Image
               src="/images/knight-at-the-crossroads.jpg"
               alt="A knight resting by the water — Knight at the Crossroads by Viktor Vasnetsov"
