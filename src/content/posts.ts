@@ -17,7 +17,7 @@ export type Post = {
 export const posts: Post[] = [
   {
     slug: "share-audio-two-bluetooth-headphones-pipewire",
-    title: "share audio between two bluetooth headphones on linux",
+    title: "share audio across multiple bluetooth headphones on linux",
     summary:
       "how to send the same audio to two or more bluetooth earbuds on linux with pipewire — one temporary command, no extra apps.",
     date: "2026-12-13",

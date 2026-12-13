@@ -99,7 +99,7 @@ export default function AboutPage() {
                 <p>
                   wrote{" "}
                   <strong className="font-semibold text-fg">
-                    share audio between two bluetooth headphones on linux
+                    share audio across multiple bluetooth headphones on linux
                   </strong>{" "}
                   —{" "}
                   <Link
